@@ -1,0 +1,28 @@
+# Gradle / Android local state
+.gradle/
+.kotlin/
+.gradle-user-home/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+
+# APKs and signing material
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+release-keystore.properties
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
